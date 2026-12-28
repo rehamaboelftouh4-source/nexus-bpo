@@ -1,0 +1,21 @@
+{
+  "name": "Nexus Leads Solutions",
+  "short_name": "Nexus Leads",
+  "description": "Managed real estate cold calling pods for US & Canada investors, wholesalers, realtors, and renovation contractors.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#081c3a",
+  "theme_color": "#081c3a",
+  "icons": [
+    {
+      "src": "./favicon.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
